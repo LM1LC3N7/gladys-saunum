@@ -6,8 +6,8 @@
     "en": "Saunum Leil sauna panels over local Modbus TCP: temperature, door, session; on/off.",
     "fr": "Panneaux de sauna Saunum Leil en Modbus TCP local : température, porte, séance ; marche/arrêt."
   },
-  "version": "0.1.2",
-  "docker_image": "ghcr.io/lm1lc3n7/gladys-saunum:0.1.2",
+  "version": "0.1.3",
+  "docker_image": "ghcr.io/lm1lc3n7/gladys-saunum:0.1.3",
   "gladys_version": ">=5.1.0",
   "cover_image": "https://raw.githubusercontent.com/LM1LC3N7/gladys-saunum/main/cover.png",
   "categories": ["appliances", "climate"],

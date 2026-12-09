@@ -1,6 +1,6 @@
 {
   "name": "gladys-saunum",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "private": true,
   "description": "Gladys Assistant external integration for Saunum Leil sauna control panels over local Modbus TCP: temperature, humidity, door, session, setpoint, light; turn off always available, heating off by default. Unofficial, not affiliated with Saunum.",
   "type": "module",

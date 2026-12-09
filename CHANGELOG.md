@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-09
+
 ### Changed
 
 - Cover: the official logo of Saunum (with its trademark notice)
@@ -41,6 +43,7 @@ the notes of the version's GitHub Release.
 - The strict fingerprint of a Saunum panel is required before turning on,
   changing the setpoint or switching the light.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-saunum/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-saunum/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-saunum/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-saunum/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-saunum/releases/tag/v0.1.1
