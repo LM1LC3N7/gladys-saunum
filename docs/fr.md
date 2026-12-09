@@ -199,3 +199,5 @@ sans réponse à temps est « Envoyée, sans confirmation ».
   gardé ses valeurs », « une extinction n’a pas pris effet ») : vérifiez le
   sauna ; il reste jusqu’au prochain lancement depuis Gladys ou une nouvelle
   configuration.
+
+Saunum et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec Saunum ni approuvée par Saunum.

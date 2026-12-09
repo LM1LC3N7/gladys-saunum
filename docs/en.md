@@ -185,3 +185,5 @@ answering in time is "Sent, without confirmation".
 - A warning in the status ("the session started from Gladys did not keep its
   values", "a turn off did not take effect"): check the sauna; it stays until
   the next start from Gladys or a new configuration.
+
+Saunum and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Saunum.

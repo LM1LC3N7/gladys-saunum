@@ -45,3 +45,5 @@ gladys-stiebel-eltron of the same author, under the same Apache License 2.0.
 
 The runtime dependency `@gladysassistant/integration-sdk` is installed from
 npm with its own license.
+
+Saunum and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Saunum.

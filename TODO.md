@@ -125,3 +125,4 @@ up to date at the end of every milestone.
   the wall clock.
 - **Polling interval**: 30 s by default (10 s – 10 min); the connection is not
   kept alive between reads (closed at 10 s idle).
+- Logo (2026-12-09): official, footer of saunum.com (assets/img/logo.png, white, on a dark card); no brand rules on the site (return and cookie policies only); owner NOT readable on the site (no company name found), so "their respective owner".

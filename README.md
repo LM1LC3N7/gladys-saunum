@@ -61,3 +61,5 @@ never the network.
 ## License
 
 Apache-2.0 (see `LICENSE`); third-party notices in `THIRD_PARTY_NOTICES.md`.
+
+Saunum and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Saunum.
